@@ -1,16 +1,20 @@
-/* General styling */
+
+/*General */
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
-    color: #333333;
-    margin: 0;
-    padding: 0;
+    background-color: #E5D9F2;
+    color: #000000;
+    margin: 20px;
+    padding: 15px;
 }
 
 /* Header */
 header {
-    background-color: #ffffff;
-    padding: 25px;
+    background-color: #
+    padding: 30px;
+    margin-bottom:30px;
+    border-radius: 20px
+    
 }
 
 /* Personal information */
@@ -18,54 +22,69 @@ header {
     display: flex;
     align-items: center;
     gap: 25px;
+    padding:30px;
+
 }
 
 #profile-photo {
-    width: 140px;
-    height: 140px;
+    width: 175px;
+    height: 175px;
     border-radius: 50%;
     border: 3px solid #2c3e50;
 }
 
 #myAddress {
-
+font-style:normal;
+line-height:1.6
 }
 
 #myAddress h2 {
-
+color:#140A06;
+margin-bottom:15px
 }
 
 /* Navigation */
 .main-navigation {
-
+text-align:center;
+font-size:17px;
+padding:15px 0;
 }
 
 .main-navigation a {
-
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
 }
 
 .main-navigation a:hover {
-
+color:#D46A6A;
 }
 
 /* Main content */
 main {
-
+width:80%;
+margin:30px auto;
 }
 
 /* Sections */
 section {
-
+background-color: #FFFFFF;
+padding:25px;
+margin-top:20px;
+border-radius:8px;
+border-left:4px solid #3498db;
 }
 
 /* Section headings */
 .highlighted {
-
+color:#5C4B8A;
+border-bottom:2px solid  #FFCCB6;
+padding-bottom:8px;
 }
 
 /* Lists */
 ul {
-
+line-height:1.8;
 }
 
 /* Tables */
@@ -78,5 +97,9 @@ table, td, th {
 
 /* Footer */
 footer {
-
+background-color: #E5D9F2;
+color:#3B3355;  
+text-align:center;
+padding:20px;
+margin-top:40px
 }
